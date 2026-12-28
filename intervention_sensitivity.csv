@@ -1,0 +1,10 @@
+targeting_percentage,hypothetical_intervention_success_rate,targeted_actual_churners,hypothetical_churn_avoided
+10,0.05,1474,73.7
+10,0.1,1474,147.4
+10,0.2,1474,294.8
+20,0.05,2768,138.4
+20,0.1,2768,276.8
+20,0.2,2768,553.6
+30,0.05,3969,198.45000000000002
+30,0.1,3969,396.90000000000003
+30,0.2,3969,793.8000000000001

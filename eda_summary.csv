@@ -1,0 +1,2 @@
+total_customers,total_features,churned_customers,retained_customers,churn_rate,missing_values_total,duplicate_rows
+100000,108,49562,50438,0.49562,368068,0

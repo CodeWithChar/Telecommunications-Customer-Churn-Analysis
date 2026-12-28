@@ -1,0 +1,4 @@
+targeting_percentage,customers_contacted,actual_churners_in_target,precision_in_target,churners_captured
+10,2000,1474,0.737,0.1487086359967716
+20,4000,2768,0.692,0.27925746569814364
+30,6000,3969,0.6615,0.4004237288135593

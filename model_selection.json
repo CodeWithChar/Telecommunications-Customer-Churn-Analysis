@@ -1,0 +1,17 @@
+{
+    "selected_model": "Random Forest (RF)",
+    "validation_results": [
+        {
+            "model": "Random Forest (RF)",
+            "validation_roc_auc": 0.6728721446926318
+        },
+        {
+            "model": "Extra Trees (ET)",
+            "validation_roc_auc": 0.6502108744610879
+        },
+        {
+            "model": "Logistic Regression (LR)",
+            "validation_roc_auc": 0.6315514121263839
+        }
+    ]
+}

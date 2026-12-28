@@ -1,0 +1,4 @@
+model,validation_roc_auc
+Random Forest (RF),0.6728721446926318
+Extra Trees (ET),0.6502108744610879
+Logistic Regression (LR),0.6315514121263839
