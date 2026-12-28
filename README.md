@@ -6,10 +6,15 @@ The project involved integrating two telecommunications datasets, conducting dat
 
 Project Scope
 Data Integration: Combined two datasets, each containing 100,000 records, into a consolidated dataset containing 100,000 customer records and 100 features.
+
 Data Quality Assessment: Examined the dataset for inconsistencies and potential data quality issues.
+
 Data Preprocessing: Prepared and transformed the data for further analysis.
+
 Feature Engineering: Developed and prepared relevant features for customer churn analysis.
+
 Exploratory Data Analysis: Investigated customer characteristics and patterns associated with churn.
+
 Model Evaluation: Assessed machine learning model performance for customer churn prediction.
 
 Business Objective
